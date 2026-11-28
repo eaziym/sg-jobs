@@ -1,131 +1,103 @@
 # Latest Jobs
 
-_Last updated: 2026-11-27_
+_Last updated: 2026-11-28_
 
-**Total jobs:** 2860 • **Companies:** 87 • **Top tag:** Others
+**Total jobs:** 2645 • **Companies:** 85 • **Top tag:** Others
 
 > Full interactive list is available at **https://eaziym.github.io/sg-jobs/**
 
 ### Preview (first 50)
 | Company | Title | Meta | Date |
 |---|---|---|---|
-| Xiaomi | [小米汽车-零售顾问-南京江宁景枫](https://xiaomi.jobs.f.mioffice.cn/index/position/7696348662725511443/detail) | 职位描述:
-1.产品讲解:
-用最热情的方式接待所有进店用户,提供专业的产品讲解,结合用户情况与使用场
-景,使用户理解产品的核心价值,激发用户对于品牌与产品的热情;
-2.试乘试驾:为顾客提供专业的试乘试… | 2026-11-27 |
-| Xiaomi | [小米汽车-服务质量专员（AI质检方向）](https://xiaomi.jobs.f.mioffice.cn/index/position/7712674198258731283/detail) | 1. AI质检指令撰写与维护：根据业务质检标准，撰写、梳理并维护AI质检规则与检测指令，确保规则覆盖业务场景、表述清晰无歧义，可被系统准确执行。
-2. 质检策略调优：基于复检结果与badcase分析，… | 2026-11-27 |
-| Xiaomi | [手机GTM](https://xiaomi.jobs.f.mioffice.cn/index/position/7712607959466428682/detail) | 1.负责秘鲁手机GTM工作，负责1-2个产品系列GTM上市工作
-2.产品策略制定（定位、定价、渠道、版本等）及分货方案制定和执行
-3.产品上市项目管理及生命周期管理（调价、收尾、备货）
-4.市场（大盘… | 2026-11-27 |
-| Xiaomi | [隐私合规专家](https://xiaomi.jobs.f.mioffice.cn/index/position/7712444567006595391/detail) | 1、法规跟踪与政策研判：跟踪全球多法域隐私、数据、AI 监管动态，输出合规指引与风险预警，支撑出海业务决策。
-2、中台体系与流程建设：参与搭建中台隐私合规制度与模板库，推动合规前置嵌入产品流程，沉淀合… | 2026-11-27 |
-| Xiaomi | [财务运营（账务方向）](https://xiaomi.jobs.f.mioffice.cn/index/position/7694588306642061619/detail) | 1. 复杂业务核算方案输出：针对出海、本地化等集团新业务模式，输出会计核算方案，明确收入确认、成本归集、费用分摊、外币折算等关键核算规则，并推动系统化落地
-2. 准则研究及适配：熟悉IFRS/CAS，… | 2026-11-27 |
-| Xiaomi | [手机相机产品经理-硬件](https://xiaomi.jobs.f.mioffice.cn/index/position/7712767904769280307/detail) | 工作职责：
-1 负责相机产品线的未来发展规划。
-2 负责相机硬件传感器等核心器件选型。
-3 负责相机卖点设计、画质定义及效果把控。
-4 负责用户画像分析、用户调研、市场反馈追踪、舆情追踪。
-岗位要求：… | 2026-11-27 |
-| Xiaomi | [新业务部-无线通信物理层软件工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7712431713939147034/detail) | 1) 从事无线通信系统中物理层软件的设计、开发、调试等工作；
-2) 负责物理层协议解读与处理，物理层时序规划与控制，与上层协议接口等相关软件研发；
-3) 负责物理层信道编解码，信道估计，调制解调软件开… | 2026-11-27 |
-| Xiaomi | [智能座舱多模态大模型研究员(资深专家)](https://xiaomi.jobs.f.mioffice.cn/index/position/7712303180348246298/detail) | 【职位描述】
-以多模态大模型为人-车-家体验变革的核心引擎，作为多模态大模型领域公认的资深专家，引领智能座舱在多模态感知、认知与交互上的根本性创新。负责从零到一构建车载多模态认知中枢，并将其转化为能够… | 2026-11-27 |
-| Xiaomi | [智能体算法工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7706003409564469523/detail) | 1、洞察 Camera 算法、AI 算法及大模型智能体的技术趋势，围绕相机业务所需技术持续创新突破。
-2、负责大模型智能体在 ISP 链路上的应用研究：让智能体理解拍摄场景与画质问题，自主调用或调度 … | 2026-11-27 |
-| Xiaomi | [非洲地区部-市场部整合营销经理](https://xiaomi.jobs.f.mioffice.cn/index/position/7711315245537249574/detail) | 岗位职责
-1. 区域营销策略与规划
-- 根据非洲区域业务目标，制定年度及季度整合营销规划，明确重点市场、产品策略、营销方向及核心 KPI。
-- 结合各国市场特点及竞争格局，制定差异化营销策略，推动 X… | 2026-11-27 |
-| Xiaomi | [南亚区域财经负责人](https://xiaomi.jobs.f.mioffice.cn/index/position/7712911097699649819/detail) | 1. 区域经营损益管理
-全面负责区域 P&L 管理，主导收入、毛利、费用、净利的预算制定、月度滚测与预实差异分析，保障区域经营目标达成
-统筹区域月度 MBR/经营分析，输出经营洞察与决策建议，支撑区域… | 2026-11-27 |
-| Xiaomi | [产品合规律师](https://xiaomi.jobs.f.mioffice.cn/index/position/7712444256610961705/detail) | 1、法规解读导入：跟踪欧盟及全球产品合规立法，判定适用范围、拆解条款并输出判断口径与操作指引，推动法规要求落到产品与流程。
-2、上市合规把关：评估出海产品合规风险，明确能否销售、以何种法律身份销售及上… | 2026-11-27 |
-| Tencent | [Tencent Cloud - Edge Platform Product Solutions Architecture Intern - Singapore 108436](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Tencent-Cloud---Edge-Platform-Product-Solutions-Architecture-Intern---Singapore_R108436) | Business Unit
-Cloud & Smart Industries Group (CSIG) is responsible for promoting the company's cloud… | 2026-11-27 |
-| Tencent | [Senior R&D Engineer, DataBuddy](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Senior-R-D-Engineer--DataBuddy_R108432) | Business Unit
-Cloud & Smart Industries Group (CSIG) is responsible for promoting the company's cloud… | 2026-11-27 |
-| Tencent | [Senior Migration Architect, Big Data & AI](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Senior-Migration-Architect--Big-Data---AI_R108425-1) | Business Unit
-Cloud & Smart Industries Group (CSIG) is responsible for promoting the company's cloud… | 2026-11-27 |
-| Tencent | [Senior Technical Product Manager, Big Data & AI](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Senior-Technical-Product-Manager--Big-Data---AI_R108428) | Business Unit
-Cloud & Smart Industries Group (CSIG) is responsible for promoting the company's cloud… | 2026-11-27 |
-| Tencent | [微信搜索-大模型算法工程师-搜索 Planner 方向](http://careers.tencent.com/jobdesc.html?postId=2091832458562682880) | 1.负责搜索 Planner 的算法设计与研发，基于大模型构建 query 理解与改写系统，覆盖纠错、归一化、意图补全、语义扩展等场景；
-2.设计并构建 SFT / RLHF / DPO 训练数据 p… | 2026-11-27 |
-| Tencent | [混元Agentic Vision算法研究员（北京/上海）(深圳)](http://careers.tencent.com/jobdesc.html?postId=2092149663925977088) | 1.主导 Visual2Code 能力建设：负责多模态大语言模型在 Visual2Code 方向的核心算法研发，围绕“视觉输入—代码理解—代码生成—执行验证”完整链路，持续提升模型从界面、图表、文档、… | 2026-11-27 |
-| Tencent | [企业微信-AI全栈研发工程师-协作办公](http://careers.tencent.com/jobdesc.html?postId=2071430928898637824) | 1.核心产品研发：负责企业微信生态内在线文档（表格 文档 智能表格 / 智能文档）核心模块的架构设计与研发，覆盖前端渲染、后端服务或算法能力等关键链路；
-2.协同与体验优化：深度参与文档实时协同编辑、… | 2026-11-27 |
-| Tencent | [WeTalk-大模型应用研发工程师-（Agent Harness）](http://careers.tencent.com/jobdesc.html?postId=1934984932162117632) | 1.负责 WeTalk Agent Harness 的设计与开发，包括 Agent Loop、编排和运行环境等核心能力；
-2.建设 Context Engineering 能力，包括上下文压缩、Ski… | 2026-11-27 |
-| Tencent | [魔方工作室-游戏音频策划-音效方向](http://careers.tencent.com/jobdesc.html?postId=2102339362867036160) | 1.负责包括但不限于游戏音效、背景音乐及配音等工作；
-2.负责产品音乐，音效，语音全流程工作，在完成需求的基础上不断完善和提升体验，对游戏音乐音效语音进行整体质量把控；
-3.确保负责产品的声音需求，从… | 2026-11-27 |
-| Tencent | [微信小店-产品策划-推荐方向](http://careers.tencent.com/jobdesc.html?postId=1936828021029838848) | 1.负责电商推荐工作，对用户需求进行挖掘和抽象、输出方案和策略、有效提升用户体验和效率；
-2.对微信内商业场景进行深入洞察，基于平台价值观和目标、提出有效策略促进生态中不同角色共同良性发展。 | 2026-11-27 |
-| Tencent | [混元文本/多模态预训练框架研发工程师（深圳/北京/上海/杭州）](http://careers.tencent.com/jobdesc.html?postId=1958073219999223808) | 1.参与开发优化大模型训练框架，支持单任务万卡以上规模高效稳定训练；
-2.参与NLP、多模态大模型结构设计，并联合业务进行模型训练效率和效果验证；
-3.参与文生图、文生视频、文生3D等业务的训练性能加… | 2026-11-27 |
-| Tencent | [腾讯营销-投放 Agent 产品专家-北京/深圳](http://careers.tencent.com/jobdesc.html?postId=2082682598882193408) | 1.负责腾讯营销广告投放 Agent 产品能力建设，围绕广告投放全场景规划并推进投放分析、素材洞察、策略建议、任务执行等能力，持续提升广告主投放效率与使用体验；
-2.深入理解广告投放业务与客户需求，通… | 2026-11-27 |
-| Tencent | [微信小程序-大模型infra工程师-Coding方向](http://careers.tencent.com/jobdesc.html?postId=2082710399224033280) | 1.负责分布式训练基础设施的建设、优化与维护，优化训练过程中的显存管理、计算资源调度与分布式通信效率，提升训练速度与资源利用率，支撑算法研发与模型训练；
-2.负责微信小程序 Coding Agent … | 2026-11-27 |
-| Tencent | [腾讯混元-混元多模态数据产品（北京/上海）](http://careers.tencent.com/jobdesc.html?postId=2104523249634426880) | 1.岗位职责；
-2.数据规划：负责图像/视频模型预训练、后训练的数据建设，与算法团队协同制定数据标准、生产方案及交付计划；
-3.数据寻源：拓展公开数据集、授权内容、定向采集及合成数据等来源，综合评估质… | 2026-11-27 |
-| Tencent | [腾讯云国际-渠道增长商务经理](http://careers.tencent.com/jobdesc.html?postId=2048750345412308992) | 1. 负责腾讯云国际市场渠道生态的拓展与增长，聚焦AI大模型（LLM）、生成式AI、AI算力、MaaS等赛道，完成所分配的渠道销售目标
-2. 与重点渠道伙伴对齐战略与销售目标，制定AI产品渠道增长方案… | 2026-11-27 |
-| Tencent | [Workbuddy-Agent 安全产品经理](http://careers.tencent.com/jobdesc.html?postId=2123589031064416256) | 1.负责 Workbuddy安全产品规划、能力建设、跟进相关需求和跨团队合作；
-2.跟踪 Agent 安全前沿技术，围绕Agent安全定产品策略推进合作；
-3.主导产品全生命周期管理：需求、方案、原型… | 2026-11-27 |
-| Tencent | [腾讯游戏-AI方向资深商业分析师](http://careers.tencent.com/jobdesc.html?postId=2071425534142885888) | 1.关注AI大模型等领域的最新动态、前沿技术突破和应用趋势，能够快速响应并及时整理和输出有价值观点；
-2.参与AI产品（AI图像/视频/3D/动画生成等）和游戏AI功能的深度测评，对技术架构、产品设计… | 2026-11-27 |
-| Tencent | [微信小程序-AI产品策划-小工具方向](http://careers.tencent.com/jobdesc.html?postId=2101537293146959872) | 1.产品策划与功能设计：参与小工具产品的功能设计，结合需求场景和数据分析持续优化产品体验；
-2.模型与 Agent 能力设计：围绕具体业务场景参与大模型链路、规则流程及 Agent 编排设计，与算法团… | 2026-11-27 |
-| Tencent | [企业微信-AI应用后台开发工程师-业务挖掘和应用（成都/北京）](http://careers.tencent.com/jobdesc.html?postId=2026648959719735296) | 1.负责企业业务知识的挖掘与构建，包括NLP信息抽取、业务流程建模、知识图谱构建与应用方案的设计与工程实现；
-2.基于业务挖掘能力构建智能化应用，结合大模型提升企业用户的业务效率与体验；
-3.协助业务… | 2026-11-27 |
-| Tencent | [微信小程序-大模型算法工程师-Coding方向](http://careers.tencent.com/jobdesc.html?postId=2082710394723545088) | 1.负责小程序代码大模型后训练工作，包括高质量训练数据合成与价值分析、SFT /RLVR 等训练方案设计落地，以及训练效果评估；
-2.建设代码任务验证与奖励信号体系，综合运用多种验证策略，持续建模和校… | 2026-11-27 |
-| Tencent | [网络运营工程师](http://careers.tencent.com/jobdesc.html?postId=2099135598198697984) | 1.负责腾讯基础架构网络日常运营工作，包括用户报障、应急响应、突发故障处理，保障公司基础网络稳定运营；
-2.负责腾讯基础架构网络告警监控管理，制定并优化告警监控策略，使用自动化手段落地，实时监控网络运… | 2026-11-27 |
-| Tencent | [微信开放平台-大模型安全算法工程师](http://careers.tencent.com/jobdesc.html?postId=2082710392638976000) | 1.利用前沿大模型算法技术，参与解决微信公众号、小程序及开放平台运营相关问题；
-2.处理海量文本、图像及行为数据，构建用户、内容和场景画像，通过大模型、多模态及多模型融合技术提升下游运营业务效率；
-3… | 2026-11-27 |
-| Tencent | [AI研效高级工程师](http://careers.tencent.com/jobdesc.html?postId=2109482480603148288) | 1.负责研效领域 AI Agent 产品的能力规划、迭代和落地；
-2.通过提示词工程、知识库、Memory 和 Tools 等技术构建 Agent 能力实现业务提质增效；
-3.构建 AI Agent … | 2026-11-27 |
-| Tencent | [微信小店-产品运营-商品基建（价格方向）](http://careers.tencent.com/jobdesc.html?postId=2092871828937814016) | 1.负责微信小店商品库的完善，优化标品/同款商品的识别策略；
-2.负责商品比价策略的优化，为比价结果的合理性、可用性负责；
-3.与搜索、推荐、治理等业务团队紧密合作，推动商品库相关能力的业务应用。 | 2026-11-27 |
-| Tencent | [企业微信-AI产品经理-效率办公 AI](http://careers.tencent.com/jobdesc.html?postId=2038501839850336256) | 1.负责企业微信文档、智能表格 AI 能力的策划与定义，包括需求调研、产品设计、效果评测及上线推动；
-2.深入理解文档创作、表格处理、数据分析、业务协作中的真实需求，持续打磨产品体验；
-3.探索 AI… | 2026-11-27 |
-| Tencent | [腾讯云-存储多模态数据高级研发工程师](http://careers.tencent.com/jobdesc.html?postId=2126214672582623232) | 1.负责腾讯云对象存储 COS 之上的多模态数据基础能力建设，围绕元数据、索引、向量、版本、生命周期与查询规划等方向，构建高性能、可治理、可复用的 AI 数据底座；
-2.搭建Data-Centric多… | 2026-11-27 |
-| Tencent | [WorkBuddy-Agent Harness策略产品经理](http://careers.tencent.com/jobdesc.html?postId=2123589033367093248) | 1.负责 WorkBuddy Harness 的智能体策略优化，围绕用户场景、上下文流转和任务执行，设计并持续完善 Agent 策略体系；
-2.独立拆解复杂的智能体应用场景，提出原创性的产品与策略思路… | 2026-11-27 |
-| Tencent | [UE微恐轻动作项目-资深玩法开发工程师](http://careers.tencent.com/jobdesc.html?postId=2082098244657262592) | 1.负责玩法三大模块：战斗、怪物、关卡的系统设计与落地；
-2.参与战斗数值调试、怪物属性配置及关卡触发机制迭代，保障体验流畅；
-3.协助美术/策划建立高效的游戏内容制作流程, 完善并持续优化工具链。 | 2026-11-27 |
-| Tencent | [腾讯云-安全策略工程师-反入侵方向](http://careers.tencent.com/jobdesc.html?postId=2082417763518955520) | 1.针对安全风险事件的发现、跟踪、分析和协调处理，安全事件应急响应，同时能对安全事件进行影响范围评定、利用复杂度分析等；
-2.反入侵策略的建设与运营，通过大数据分析和挖掘发现腾讯云平台中出现的各种恶意… | 2026-11-27 |
-| Tencent | [微信-多模态大模型算法工程师-OCR与文档理解方向（北京）](http://careers.tencent.com/jobdesc.html?postId=2034237425647255552) | 负责微信在OCR、文档理解等垂类方向的多模态大模型技术研发和业务落地，支持相关模型在微信C端应用，以及视频号、公众号、微信小店等业务的搜索、推荐、审核等领域的应用。 | 2026-11-27 |
-| Tencent | [WorkBuddy-海外开放平台高级产品经理（北上深）](http://careers.tencent.com/jobdesc.html?postId=2126226563182804992) | 1.负责 WorkBuddy 海外开放平台的规划，包括开发者入驻、能力发布与审核、分发和商业化这几条主要链路；
-2.研究海外重点市场的开发者生态、AI Agent 平台竞品和当地平台政策，制定海外开发… | 2026-11-27 |
-| Tencent | [腾讯云-资深公有云技术咨询解决方案架构师](http://careers.tencent.com/jobdesc.html?postId=2105885783503323136) | 1.Solution Design:
-2.Lead the design and delivery of advanced, scalable cloud and database solutions… | 2026-11-27 |
-| Tencent | [《三角洲行动》叙事策划（任务）](http://careers.tencent.com/jobdesc.html?postId=2015743823438831616) | 1.参与任务叙事、玩法及其他内容表达的设计与创作，负责制订落地方案并跟进实施；
-2.参与任务相关的叙事内容（包括但不限于语音、演绎台本）创作，与配音和演绎团队合作，保证叙事内容与任务叙事表达目标一致；… | 2026-11-27 |
-| Tencent | [微信小游戏-测试开发工程师](http://careers.tencent.com/jobdesc.html?postId=1945692266278551552) | 1.负责微信小游戏产品的测试能力/工具/平台开发；
-2.根据业务需求建设合适的测试框架或工具，解决复杂测试问题（如引擎适配、多端兼容、异常检测等），推动研发流程中的质量提升与效率优化。 | 2026-11-27 |
-| Tencent | [腾讯云-MaaS高级后台研发工程师(北/上/深/成)](http://careers.tencent.com/jobdesc.html?postId=2126213163232964608) | 1.负责腾讯云MaaS核心平台研发，涵盖模型托管、在线推理、微调训练、数据预处理、Prompt工程、安全审核等全链路系统设计与实现；
-2.负责MaaS产品API网关、SDK、控制台、任务调度系统、监控… | 2026-11-27 |
-| Tencent | [WorkBuddy-开发者工具产品经理(AI 生产力方向)(北上深)](http://careers.tencent.com/jobdesc.html?postId=2126226565829410816) | 1.负责 WorkBuddy 开放平台开发者工具的规划和迭代，让开发者能高效地把know-how 和数据做成插件和连接器（MCP）、buddy 应用、Agent 等生态能力，提高用户的使用效率；
-2.… | 2026-11-27 |
-| Tencent | [企业微信-客户成功-行业解决方案专家（KA）（北京/深圳/上海）](http://careers.tencent.com/jobdesc.html?postId=2098283879608791040) | 1.对负责行业的行业解决方案负责：通过用户调研、数据分析等手段，梳理提炼行业的内部及外部业务链条、组织模式、高频场景等，基于企业微信的原生能力及开放能力，构建行业化解决方案，推进相应解决方案在客户项目… | 2026-11-27 |
-| Tencent | [企业微信-AI应用后台开发工程师-AI大模型应用（成都/北京）](http://careers.tencent.com/jobdesc.html?postId=2037467994921271296) | 1.负责企业微信AI应用后台系统的设计、开发与迭代，集成大模型能力，为企业用户提供智能对话、RAG检索增强、任务自动化等场景服务；
-2.构建高可用、低延迟的模型调用与服务调度框架，优化AI请求链路的稳… | 2026-11-27 |
+| Tencent | [荒野乱斗国服 · 高级游戏运营](http://careers.tencent.com/jobdesc.html?postId=2123298934679056384) | 1. 负责荒野乱斗国服的中长期运营策略制定，统筹版本节奏、商业化规划与玩家生态建设，对关键业务指标负责；
+2. 对接发行链路上下游各合作伙伴（含研发、平台及 Supercell 全球团队），协调资源推… | 2026-11-28 |
+| Tencent | [和平精英-系统策划（绿洲启元）](http://careers.tencent.com/jobdesc.html?postId=2092153188865196032) | 1.负责绿洲启元UGC平台系统设计与落地，涵盖创作、发布、内容分发、社区及生态激励等模块；
+2.深入开发者创作全链路，挖掘创作、调试、发布和运营中的痛点，提升创作效率与服务体验；
+3.洞察玩家内容消费… | 2026-11-28 |
+| Tencent | [腾讯云-山东泛政销售](http://careers.tencent.com/jobdesc.html?postId=2110628118342582272) | 1.负责腾讯云在山东地区泛政行业的销售工作，包括目标客户的开发与维护及跟进、市场策略制定、合作伙伴管理等；
+2.聚焦销售，有坚定的执行力，达成公司制定的目标任务和KPI考核目标；
+3.维护跟进现有客户… | 2026-11-28 |
+| Stripe | [Software Engineer](https://stripe.com/jobs/search?gh_jid=8421452) | Who we are 
+ About Stripe 
+ Stripe, LLC. is a financial infrastructure platform for businesses. Mill… | 2026-11-28 |
+| Morgan Stanley | [Fiduciary Consulting Group - Institutional Retirement Consultant - Executive Director](https://morganstanley.eightfold.ai/careers?source=mscom&start=0&pid=549801532729&sort_by=timestamp) |  | 2026-11-28 |
+| Meituan | [项目管理部-资深项目经理](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4872845114) | 1.重点项目全生命周期管理：负责事业部S/A级重点业务项目，明确目标与核心策略，整合项目计划，管控进度与风险，借助AI工具提升交付效率与质量，保障项目成功交付。 2.跨部门协同与卡点拉通：识别跨部门协… | 2026-11-28 |
+| Meituan | [美团骑行-资产配置策略（策略运营）](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4956376707) | 1、资产经营分析与机会发现：以城市为策略单元，识别资产经营异常与机会点；具备从城市经验抽象共性规律的能力，支撑大区/全国策略研判，输出经营诊断结论，推动区域决策优化。 2、差异化资产配置策略设计：基于… | 2026-11-28 |
+| McKinsey & Company | [Engagement Manager – Tech & AI](https://mckinsey.avature.net/en_US/careers/ApplicationMethods?folderId=114684) |  | 2026-11-28 |
+| Manulife | [Regional Vice President, Guaranteed Wealth Solutions - Ontario (excluding GTA), Quebec and Atlantic](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/CAN-Ontario---Full-Time-Remote/Regional-Vice-President--Guaranteed-Wealth-Solutions---Ontario--excluding-GTA---Quebec-and-Atlantic_JR26110562-1) |  | 2026-11-28 |
+| Manulife | [Director, Group Finance Accounting Policy](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Director--Group-Finance-Accounting-Policy_JR26101473-1) |  | 2026-11-28 |
+| Manulife | [Analyst, GWAM & GA Operational Resilience](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Analyst--GWAM---GA-Operational-Resilience_JR26111374) |  | 2026-11-28 |
+| HSBC China | [Associate Director, Corporate Sales](https://portal.careers.hsbc.com/careers/job/563774612325366) |  | 2026-11-28 |
+| GlobalFoundries | [Senior HR Business Partner (Contract on external payroll)](https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/Singapore/Senior-HR-Business-Partner--Contract-on-external-payroll-_JR-2606837) |  | 2026-11-28 |
+| Waymo | [Senior Systems Engineer, Vehicle Security](https://careers.withwaymo.com/jobs?gh_jid=8422771) | Waymo is an autonomous driving technology company with the mission to be the world's most trusted dr… | 2026-11-28 |
+| Citi | [Head Universal Banker, Bilingual English/Spanish Speaking Preferred, Weston Country Isles Branch](https://citi.wd5.myworkdayjobs.com/2/job/Weston-Florida-United-States/Head-Universal-Banker--Bilingual-English-Spanish-Speaking-Preferred--Weston-Country-Isles-Branch_261011862) |  | 2026-11-28 |
+| Citi | [Trader, AVP](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Trader--AVP_261006916) |  | 2026-11-28 |
+| Citi | [Banking - Investment Banking, Full Time Analyst, Houston - US 2027](https://citi.wd5.myworkdayjobs.com/2/job/Houston-Texas-United-States/Banking---Investment-Banking--Full-Time-Analyst--Houston---US-2027_26978694) |  | 2026-11-28 |
+| Benevity | [Senior Program Manager, Transformation](https://jobs.ashbyhq.com/benevity/cc4b2845-1e6b-47ef-ba89-d5b7de097011) | MEET BENEVITY
+
+Benevity is the way the world does good, providing companies (and their employees) wi… | 2026-11-28 |
+| 1Password | [Customer Support Technical Representative](https://jobs.ashbyhq.com/1password/6834777e-7707-4376-960f-c47db08eea8b) | 1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spo… | 2026-11-28 |
+| Jobber | [Customer Onboarding Specialist](https://jobs.ashbyhq.com/jobber/320245aa-78b1-45df-bbd8-3367797bae12) | DOES YOUR DEFINITION OF SUCCESS MEAN EMPOWERING OTHERS?
+
+Then Jobber might be the place for you! We’… | 2026-11-28 |
+| Float | [SEO & AEO Manager](https://jobs.ashbyhq.com/Float/4511fbc0-8a5a-4c5b-8d15-a3f88e5db479) | This posting reflects a current, actively recruited opening at Float. All applications are being rev… | 2026-11-28 |
+| 1Password | [Director, Channel Operations](https://jobs.ashbyhq.com/1password/706c56db-a8a8-4c92-9954-36c2beeba7c5) | 1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spo… | 2026-11-28 |
+| Hopper | [Senior Product Manager, Offers & Loyalty Partnerships](https://jobs.ashbyhq.com/hopper/9098d914-9b2c-45a0-a56c-975819194041) | About the Role
+
+As a Senior Product Manager, Offers & Loyalty Partnerships, you will own a high-visi… | 2026-11-28 |
+| Hopper | [Senior Product Manager, Offers & Loyalty Partnerships](https://jobs.ashbyhq.com/hopper/cce128ff-1f74-43cc-98e2-2410eea1f5b4) | About the Role
+
+As a Senior Product Manager, Offers & Loyalty Partnerships, you will own a high-visi… | 2026-11-28 |
+| Cohere | [Technical Program Manager, Model Delivery](https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2) | WHO ARE WE?
+
+Cohere is the leading security-first enterprise AI company.  We build cutting-edge foun… | 2026-11-28 |
+| ByteDance | [Fashion Vertical Content Operation Project Intern (Lemon8 US) - 2027 Start](https://joinbytedance.com/search/7712328735974574341) | Team intro
+Lemon8 is a social media platform committed to building a diverse and inclusive community… | 2026-11-28 |
+| ByteDance | [内容运营-抖音电商](https://jobs.bytedance.com/experienced/position/7426595638585280818/detail) | 1、洞察站内外内容主张及用户消费趋势，挖掘供给及流量的机会点，解决电商内容痛点，推动目标供给和流量的增长；
+2、内容供给增长：搭建内容（包含短视频、图文、直播）供给牵引机制，完善内容挖掘、供需分析、供… | 2026-11-28 |
+| ByteDance | [大客户销售（服饰配饰）-抖音生活服务（广州/深圳）](https://jobs.bytedance.com/experienced/position/7619565662621354293/detail) | 1、负责零售行业销售与客户运营，整合平台和商家资源，用内容服务消费者，实现行业GMV增长；
+2、深度客情维护，和商户决策层、关键人员建立并保持良好的关系，可获得核心/关键信息，提高合作紧密度，保持客户… | 2026-11-28 |
+| ByteDance | [商家工作台产品经理（商家流程与首页方向）-TikTok Shop](https://jobs.bytedance.com/experienced/position/7563251205117462837/detail) | 1、基于TikTok Shop商家分层体系与平台业务目标，深入分析各市场不同类型商家的核心诉求、经营流程（SOP）及关键决策路径，为产品设计提供扎实依据；
+2、围绕商家生命周期，针对不同经营模式的特点… | 2026-11-28 |
+| ByteDance | [公有云商务-Data](https://jobs.bytedance.com/experienced/position/7615626851586771253/detail) | 1、协助商务合同谈判与议价，负责维护供应商合作关系，同步供应商合作需求与反馈，对接并解决相关问题，更新基础信息；
+2、承接商务基础工作，负责供应商准入资料收集、信息核对及流程协助，辅助完成商务合同签署… | 2026-11-28 |
+| ByteDance | [大客户广告销售-大健康行业](https://jobs.bytedance.com/experienced/position/7361276922859653402/detail) | 1、维护并开拓大健康类行业客户，建立与企业的深度合作关系，推动今日头条、抖音、西瓜视频、抖音火山版等公司旗下产品的广告营收；
+2、与公司关联部门联系沟通，确保广告及时投放与问题反馈、广告资源的合理利用… | 2026-11-28 |
+| ByteDance | [Seedance内容策略运营（MaaS海外方向） - 火山方舟](https://jobs.bytedance.com/experienced/position/7633324703919655173/detail) | 团队介绍：火山方舟是火山引擎推出的一站式大模型服务平台，是中国大模型市场产品和份额领跑者。平台提供模型推理、评测、精调等全流程服务。方舟搭载了豆包及业界主流大模型，提供丰富的插件生态和AI应用开发服务… | 2026-11-28 |
+| ByteDance | [大模型策略产品经理（话题方向） - 抖音UGC](https://jobs.bytedance.com/experienced/position/7699037750419589381/detail) | 团队介绍：我们为抖音UGC的交流活跃与氛围负责，通过激发用户分享其兴趣爱好、衣食住行真实生活，逐渐构建真诚互动、具有一定利他性的UGC内容生态。团队组成多元， 有成员通过敏锐的用户洞察做产品创新，有成… | 2026-11-28 |
+| ByteDance | [战略分析师（广告）-经营办公室](https://jobs.bytedance.com/experienced/position/7686065091068840197/detail) | 1、设计公司广告业务长期战略发展计划，与各业务团队紧密配合，对相关领域进行持续深度的研究，洞察市场变化与趋势，识别战略可行性，推动管理层的业务决策的讨论、判断与落地；
+2、通过专题研究的形式，对业务问… | 2026-11-28 |
+| ByteDance | [服务器系统硬件研发工程师-Data](https://jobs.bytedance.com/experienced/position/7563190715363952901/detail) | 1、把握服务器技术发展趋势，进行业内新技术的调研；结合公司实际业务，进行计算、存储、异构等新型服务器架构的方案评估，推动项目落地；
+2、负责字节跳动计算型、存储型、GPU等定制化服务器产品的硬件规格定… | 2026-11-28 |
+| ByteDance | [Agentic RecSys算法工程师 - 抖音](https://jobs.bytedance.com/experienced/position/7654560536566991157/detail) | 团队介绍：Data-抖音团队，负责抖音APP的推荐算法、AI大模型应用、内容算法、增长算法、广告自动化投放、智能对话等算法工作，对接全链路各体裁（短视频，图文）各业务（内容消费，互动，UGC，双列，社… | 2026-11-28 |
+| ByteDance | [测试开发工程师-国际化直播方向（北京/深圳）](https://jobs.bytedance.com/experienced/position/6963899330390444302/detail) | 1、参与字节跳动直播业务质量保障工作； 
+2、探索产品安全保障体系，把控产品安全合规风险； 
+3、深度参与产品研发过程，协同各角色持续优质交付产品； 
+4、通过工具平台开发、自动化测试与性能测试等技术… | 2026-11-28 |
+| ByteDance | [国际化商业战略分析](https://jobs.bytedance.com/experienced/position/7512038344811366664/detail) | 1、作为战略伙伴，支持国际化广告产品和研发团队，与业务团队紧密合作，通过重点专项的方式寻找收入提升机会；
+2、对接业务负责人，根据业务需求，完成产品洞察、数据分析、和客户调研，产出策略建议，协助业务负… | 2026-11-28 |
+| ByteDance | [Android Framework开发工程师-移动OS](https://jobs.bytedance.com/experienced/position/7442225542767839506/detail) | 1、探索AI技术与移动端的创新结合，参与智能化功能开发与落地实践；
+2、负责Android端基础架构设计与核心模块开发，构建高性能、可扩展的客户端应用；
+3、参与Android系统的深度定制和开发，框… | 2026-11-28 |
+| ByteDance | [大模型搜索安全策略-大模型安全群组](https://jobs.bytedance.com/experienced/position/7712435166811097397/detail) | 1、负责大模型联网搜索、网页读取及插件调用等场景的安全策略建设，识别外部信息引入、工具调用与模型输出各环节的风险，制定风险分类、判定标准及处置策略；
+2、围绕搜索结果、网页内容、链接及插件返回信息，开… | 2026-11-28 |
+| ByteDance | [高级基带工程师/专家-AI创新业务](https://jobs.bytedance.com/experienced/position/7660930207070603573/detail) | 1、负责硬件基带相关研发工作，根据产品需求完成硬件方案评估、方案设计和器件选型；
+2、进行原理图设计、PCB布局布线指导，以及功能和性能调试，解决测试过程中出现的问题；
+3、以提升能效比为目标进行系统… | 2026-11-28 |
+| ByteDance | [豆包工作企业增长AI产品经理（平台方向） - 创造力服务平台](https://jobs.bytedance.com/experienced/position/7710166940492876037/detail) | 团队介绍：创造力服务平台(Creativity Service Platform)，整体负责字节跳动 MaaS 和 SaaS 等云服务的市场、销售和客户服务。
+通过火山引擎、BytePlus，面向全球… | 2026-11-28 |
+| ByteDance | [短剧媒资库策略运营-CQC](https://jobs.bytedance.com/experienced/position/7709760662924937477/detail) | 1、负责短剧媒体资产库的维护及迭代优化，对数据质量和效率负责；
+2、优化媒体资产库管理流程及媒体资产库产品功能，规范运营动作，提高媒体资产库运营效率和用户体验；
+3、负责媒体资产库内容的维护及治理，建… | 2026-11-28 |
+| ByteDance | [物流资产管理负责人-TikTok Shop](https://jobs.bytedance.com/experienced/position/7670056507388725557/detail) | 1、负责国际物流固定资产及长期资产的全生命周期管理，覆盖资产需求、采购到仓、验收、入账、使用、盘点、调拨、维修、报废和处置等环节，建立并维护资产台账，确保资产位置、使用人、责任部门、资产状态、启用时间… | 2026-11-28 |
+| ByteDance | [硬件成本经理-集成电路](https://jobs.bytedance.com/experienced/position/7539772567570745618/detail) | 1、负责芯片原材料和成品的成本管理；
+2、负责结算管理；
+3、负责成本竞争力评估和趋势分析；
+4、负责成本管理系统流程建设。 | 2026-11-28 |
+| ByteDance | [供应商商务运营 - 抖音电商](https://jobs.bytedance.com/experienced/position/7698686314141583669/detail) | 团队介绍：抖音电商以“总能发现好东西”为主张，致力于成为用户发现丰富好物的首选平台。众多抖音创作者通过短视频、直播、商城等丰富的形式，给用户提供更个性化、更生动、更高效的消费体验。同时，抖音电商积极引… | 2026-11-28 |
+| ByteDance | [业务培训专家-TikTok生活服务](https://jobs.bytedance.com/experienced/position/7674910358478555397/detail) | 1、设计并开发培训课程与材料：包括新员工入职培训、销售技能提升、产品知识、行业洞察、商家运营方法和管理者赋能课程，开发维护课程大纲、讲师手册、演练案例、角色扮演脚本、销售话术、知识测验和训后行动计划；… | 2026-11-28 |
+| ByteDance | [芯片研发硬件品类采购专家 - 芯片研发](https://jobs.bytedance.com/experienced/position/7708721307883030789/detail) | 团队介绍：字节芯片研发团队目前工作主要集中在芯片设计环节，主要围绕字节自身业务展开芯片探索，为字节多项业务的专用场景定制硬件优化，设计多款基于先进半导体工艺的云端复杂芯片，以期提升性能、降低成本。早期… | 2026-11-28 |
+| ByteDance | [CNOB MSO商业化策略运营专家（中国出海）-Global Business Solutions](https://jobs.bytedance.com/experienced/position/7708708362599598341/detail) | 1、负责客户开发与客户管理规则的设计、运营和迭代；
+1）建立并持续优化客户开发、客户归属、冲突处理、奖惩等规则和流程，确保政策逻辑清晰、标准统一、执行可落地；
+2）根据业务策略和发展阶段变化，迭代相关… | 2026-11-28 |
+| ByteDance | [业务架构资深工程师（数据存储同步方向）-TikTok泛架构](https://jobs.bytedance.com/experienced/position/7604881329298688261/detail) | 团队介绍：TikTok是一个覆盖150个国家和地区的国际短视频平台，我们希望通过TikTok发现真实、有趣的瞬间，让生活更美好。TikTok 在全球各地设有办公室，全球总部位于洛杉矶和新加坡，办公地点… | 2026-11-28 |
