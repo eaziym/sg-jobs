@@ -1,93 +1,142 @@
 # Latest Jobs
 
-_Last updated: 2026-12-06_
+_Last updated: 2026-12-07_
 
-**Total jobs:** 3047 • **Companies:** 91 • **Top tag:** Others
+**Total jobs:** 2922 • **Companies:** 90 • **Top tag:** Others
 
 > Full interactive list is available at **https://eaziym.github.io/sg-jobs/**
 
 ### Preview (first 50)
 | Company | Title | Meta | Date |
 |---|---|---|---|
-| Tencent | [WorkBuddy – International Ecosystem Partnerships & Operations Manager](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/WorkBuddy---International-Ecosystem-Partnerships---Operations-Manager_R108441) | Business Unit
-Cloud & Smart Industries Group (CSIG) is responsible for promoting the company's cloud… | 2026-12-06 |
-| Tencent | [英雄联盟IP-社区高级游戏运营](http://careers.tencent.com/jobdesc.html?postId=2108167335952171008) | 1.统筹节点与活动运营： 围绕版本、商业化及赛事节点，制定官方社区自走棋专区的运营与发行策略，负责活动策划、落地及复盘，提升参与和活跃，对节点目标负责；
-2.激发内容共创： 围绕版本攻略、赛事热点及社… | 2026-12-06 |
-| Tencent | [《无畏契约》IP游戏-社区游戏运营](http://careers.tencent.com/jobdesc.html?postId=2117531623531659264) | 1.统筹关键节点运营：围绕赛事、版本更新、商业化等节点，制定官方社区无畏契约的运营与发行策略，联动内容、活动及渠道资源，推动落地并对节点目标负责；
-2.挖掘用户价值：洞察玩家需求，通过用户分层、场景化… | 2026-12-06 |
-| Meituan | [X项目业务分析](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4963819471) | 1. 负责小象X项目的业务分析工作，深入理解业务需求，输出高质量的分析报告与解决方案。 2. 与商品、营运等多部门协作，推动业务目标落地并持续优化业务流程。 3. 通过数据分析挖掘业务增长机会，建立关… | 2026-12-06 |
-| Meituan | [Marketing Manger/ Assistant Marketing Manger](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4884421865) | Marketing Manager Responsibilities: - Develop and implement comprehensive brand marketing strategies… | 2026-12-06 |
-| ByteDance | [GenAI Solution Architect - BytePlus](https://joinbytedance.com/search/7712798324261210421) | Join the Fast-Growing BytePlus Team
-BytePlus is one of the newer Business Units formed to serve glob… | 2026-12-06 |
-| ByteDance | [AI存储固件开发工程师中后端（存算与AI） - 芯片研发](https://jobs.bytedance.com/experienced/position/7694590729039857925/detail) | 团队介绍：聚焦存算一体芯片设计，主要围绕AI大模型应用场景进行高能效计算技术创新，设计多款基于存算一体架构的高能效AI芯片，突破传统冯・诺依曼架构下的 "内存墙" 瓶颈，提升能效比、降低算力成本。团队… | 2026-12-06 |
-| ByteDance | [APP用户增长运营-抖音生活服务](https://jobs.bytedance.com/experienced/position/7574380285216999685/detail) | 1、负责独立APP用户增长工作，综合站内外渠道，通过投放/导流/裂变等手段，对新增、DAU、ROI等目标负责；
-2、结合各渠道和用户特性，制定投放策略，提升投放效率，联动平台资源（营销、流量、补贴等）… | 2026-12-06 |
-| ByteDance | [交易搜索生活服务供给流量策略运营 - 抖音搜索](https://jobs.bytedance.com/experienced/position/7698208575328651525/detail) | 团队介绍：抖音搜索是抖音的核心产品能力之一，满足用户找内容、找商品、找服务、找经验、找人等多元需求，基于海量的内容和商品供给、领先的意图识别和产品能力，用户搜索规模保持高速增长，快速成为中国第一梯队的… | 2026-12-06 |
-| ByteDance | [AI测试开发工程师（Agent方向）（广州） - 抖音研发中台](https://jobs.bytedance.com/experienced/position/7031785248094718245/detail) | 团队介绍：抖音研发中台团队主要负责抖音、剪映、今日头条、番茄小说、财经等产品的质量建设，面向质量、体验、安全提供全方位、深层次、高效的解决方案。
-
-1、深度参与公司用户增长、投放、营销等系统的质量保障… | 2026-12-06 |
-| ByteDance | [AI策略产品经理-Dev Infra](https://jobs.bytedance.com/experienced/position/7626224941537380661/detail) | 1、负责字节跳动研发基础设施平台的Agent产品评测，方向涵盖研发效能、质量、可观测性等；
-2、根据各方向垂域Agent的业务特点与价值，制定合理的评测标准与评测集；
-3、开发对齐数据采集和生产的方法… | 2026-12-06 |
-| ByteDance | [客服（资质核验方向）-体验与服务](https://jobs.bytedance.com/experienced/position/7537303250790795527/detail) | 1、负责抖音用户身份资质信息的内容质量工作，依据平台规则和标准进行内容质量把控和验真；
-2、基于案例的研判发现各类平台流程、策略、质量等问题导致的体验误伤，并能聚类反馈，推动解决。 | 2026-12-06 |
-| ByteDance | [资深委外管理](https://jobs.bytedance.com/experienced/position/7340521157547165962/detail) | 1、负责委外催收团队管理，包含催收策略宣导、目标制定、业绩追踪等；
-2、根据委外催收机构日常业绩表现及人力情况，提出委外策略建议；
-3、负责委外催收机构业务对接，包含回收明细发送、佣金计算、协助扣款、… | 2026-12-06 |
-| ByteDance | [信贷用户增长运营-财经](https://jobs.bytedance.com/experienced/position/7484177410519615752/detail) | 1、负责信贷产品的潜新户阶段生命周期运营管理，制定产品运营策略和机制，对用户进行分层管理，设计营销策略，策划营销活动，对接算法进行策略优化；
-2、能够独立完成信贷产品的运营策略和全链路转化提效需求，协… | 2026-12-06 |
-| ByteDance | [风控数据开发工程师-财经](https://jobs.bytedance.com/experienced/position/7204301418261514551/detail) | 1、负责风控数据集市建设，包括业务数据宽表、图数仓、知识图谱等数据研发工作，全面支撑业务发展；
-2、负责对自有数据、三方数据进行分层管理和加工，结合数据仓库生产宽表；
-3、负责风控特征库建设，对数据挖… | 2026-12-06 |
-| ByteDance | [高级售前咨询顾问（人力方向） - 创造力服务平台](https://jobs.bytedance.com/experienced/position/7633322954918988037/detail) | 团队介绍：创造力服务平台(Creativity Service Platform)，整体负责字节跳动 MaaS 和 SaaS 等云服务的市场、销售和客户服务。
-通过火山引擎、BytePlus，面向全球… | 2026-12-06 |
-| ByteDance | [渠道销售经理（电商广告）-中国广告销售平台（上海）](https://jobs.bytedance.com/experienced/position/6906083124691863821/detail) | 1、负责代理商的日常管理，包括但不限于准入、考核、清退、风控等，保障代理商日常运营，推动代理达成业绩目标；
-2、了解内外部电商类广告业务及产品动态，分析代理商经营现状并输出健康度报告，包含但不限于目标… | 2026-12-06 |
-| ByteDance | [Seedance数据策略与评测产品经理 - AI数据与安全](https://jobs.bytedance.com/experienced/position/7709732052342294837/detail) | 团队介绍：AI 数据与安全团队为 Seed 基座模型及 AI 原生应用提供跨模态数据服务，覆盖数据生产全流程，包含模型评估标准的制定、数据规模化生产、数据飞轮搭建，不断提升数据质量，支持模型快速迭代。… | 2026-12-06 |
-| ByteDance | [资深安全工程师（漏洞管理方向） - 安全与风控](https://jobs.bytedance.com/experienced/position/7714619505313401141/detail) | 团队介绍：我们通过部署先进的安全系统、推行标准化操作流程，构建基于零信任的安全防护体系，提升字节跳动全球办公环境的整体安全态势。我们坚持以主动预防为核心，同时构建敏捷高效的安全响应能力，为全球办公环境… | 2026-12-06 |
-| ByteDance | [番茄音乐标准运营-CQC](https://jobs.bytedance.com/experienced/position/7715286035521947909/detail) | 1、负责音乐内容安全与质量标准的规划、制定、迭代与维护，搭建覆盖文本、视频、图片等形态的标准体系，为平台内容安全与质量治理提供依据；
-2、跟踪政策法规与平台风险变化，结合音乐内容特点，对新型业务场景、… | 2026-12-06 |
-| ByteDance | [游戏引擎开发专家（云原生方向）-抖音直播](https://jobs.bytedance.com/experienced/position/7416338799603288330/detail) | 1、参与开发云原生游戏相关技术产品，跟进云原生社区新技术预研和落地；
-2、按照产品技术架构，参与云渲染的部署和问题解决，实现云/端的逻辑交互。 | 2026-12-06 |
-| ByteDance | [大模型推荐算法工程师 - 创造力服务平台](https://jobs.bytedance.com/experienced/position/7712039082641639733/detail) | 团队介绍：创造力服务平台(Creativity Service Platform)，整体负责字节跳动 MaaS 和 SaaS 等云服务的市场、销售和客户服务。
-通过火山引擎、BytePlus，面向全球… | 2026-12-06 |
-| ByteDance | [AI Agent前端开发工程师-开发者服务](https://jobs.bytedance.com/experienced/position/6942392959539235109/detail) | 1、负责AI Agent研发平台的前端研发工作(Web、全栈、桌面端、IDE插件等)，采用优秀技术方案保证平台稳定性、性能和体验；
-2、围绕AI Agent研发平台实现前端项目从需求、编码、测试到上线… | 2026-12-06 |
-| ByteDance | [模型平台研发工程师-财经](https://jobs.bytedance.com/experienced/position/7345396446521592090/detail) | 1、负责内部模型平台训练框架开发，服务于金融与增长场景；
-2、负责大规模机器学习在线模型推理框架的研发与优化；
-3、与算法工程师深度合作，为重点项目进行算法与系统的联合优化，包括特征平台建设、模型平台… | 2026-12-06 |
-| ByteDance | [互联网信贷用户策略-财经](https://jobs.bytedance.com/experienced/position/7180181647081163067/detail) | 1、负责信贷产品的新户运营工作，制定运营策略，根据不同的客群属性匹配新户Offer及使用引导，促进首支、次支转化；
-2、负责用户新户阶段生命周期运营管理，制定产品运营策略和机制，对用户进行分层管理，设… | 2026-12-06 |
-| ByteDance | [AI智能产品经理-财经](https://jobs.bytedance.com/experienced/position/7587345213140568373/detail) | 1、AI应用落地：聚焦大模型等AI能力在财经场景的落地，如：智能客服、AI助手、业务质检等；
-2、全链路对产品负责：独立完成需求分析、方案设计、模型评测及算法效果打磨、对算法效果与用户体验负责；
-3、… | 2026-12-06 |
-| Affirm | [BSA Compliance Lead - Affirm Bank](https://job-boards.greenhouse.io/affirm/jobs/8219408003) |  | 2026-12-06 |
-| Vercel | [Marketing Operations Manager](https://job-boards.greenhouse.io/vercel/jobs/6280828004) | About Vercel: 
- Vercel is the agentic infrastructure company, freeing people and agents to ship what… | 2026-12-05 |
-| Tencent | [Large Model Algorithm Researcher Intern 108458](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458-1) | Business Unit
-Technology Engineering Group (TEG) is responsible for supporting the company and its b… | 2026-12-05 |
-| Tencent | [异构加速框架工程师（深圳/北京/上海）](http://careers.tencent.com/jobdesc.html?postId=2036976620622999552) | 1.协同算法团队co-desgin，针对AI推理构建GPU/AI芯片底层性能优化与调优；
-2.机器学习框架层架构创新，核心模块优化和扩展，提升计算效率与资源利用率；
-3.深入分析GPU/AI芯片的硬件… | 2026-12-05 |
-| Tencent | [AI影视编剧/文学统筹](http://careers.tencent.com/jobdesc.html?postId=2128997590006677504) | 1.编剧创作。负责故事大纲、分集或分场大纲和完整剧本的创作：电影要把握整体结构和情绪曲线，剧集要兼顾单集完整和集尾钩子。塑造人物：为主要角色建立人物小传、动机线和成长弧，保证全片或全剧人物言行一致。写… | 2026-12-05 |
-| Tencent | [腾讯视频-AI影视技术导演](http://careers.tencent.com/jobdesc.html?postId=2128999094201532416) | 1.主导 AIGC 短片项目全流程，包括剧本/分镜梳理、美术风格设定、图像/视频生成、节奏剪辑、动效整合、配音配乐与成片输出；
-2.灵活使用多模态AI工具，高效推进多镜头素材生成、风格一致性控制及情绪… | 2026-12-05 |
-| Tencent | [腾讯视频-AI影视导演](http://careers.tencent.com/jobdesc.html?postId=2128998990912598016) | 1.主导 AIGC 短片项目全流程，包括剧本/分镜梳理、美术风格设定、图像/视频生成、节奏剪辑、动效整合、配音配乐与成片输出；
-2.灵活使用多模态AI工具，高效推进多镜头素材生成、风格一致性控制及情绪… | 2026-12-05 |
-| Samsara | [Director, Finance](https://www.samsara.com/company/careers/roles/8175608?gh_jid=8175608) |  | 2026-12-05 |
-| Samsara | [Engagement Services Manager](https://www.samsara.com/company/careers/roles/8439709?gh_jid=8439709) |  | 2026-12-05 |
-| Robinhood | [Senior Manager of Compliance, CCO Robinhood Singapore](https://boards.greenhouse.io/robinhood/jobs/8359804?t=gh_src=&gh_jid=8359804) | <div class="content-intro"><h2>Join us in building the future of finance.</h2> <p>Our mission is to … | 2026-12-05 |
-| Robinhood | [Investor Relations, Senior Manager](https://boards.greenhouse.io/robinhood/jobs/8447883?t=gh_src=&gh_jid=8447883) | <div class="content-intro"><h2>Join us in building the future of finance.</h2> <p>Our mission is to … | 2026-12-05 |
-| Reddit | [Senior Client Account Executive, Mid-Market (B2C Services)](https://job-boards.greenhouse.io/reddit/jobs/8448397) | <div class="content-intro"><div class="c-message_kit__blocks c-message_kit__blocks--rich_text"> <div… | 2026-12-05 |
-| Reddit | [Client Account Manager, Startups](https://job-boards.greenhouse.io/reddit/jobs/8329278) | <div class="content-intro"><div class="c-message_kit__blocks c-message_kit__blocks--rich_text"> <div… | 2026-12-05 |
-| Reddit | [Client Account Executive, Mid-Market (B2C Services)](https://job-boards.greenhouse.io/reddit/jobs/8444116) | <div class="content-intro"><div class="c-message_kit__blocks c-message_kit__blocks--rich_text"> <div… | 2026-12-05 |
-| Pinterest | [Senior Client Account Manager  (eCommerce) - Greater China Region](https://www.pinterestcareers.com/jobs/?gh_jid=8450284) | <div class="content-intro"><p><strong>About Pinterest:</strong></p> <p>Millions of people around the… | 2026-12-05 |
-| Pinterest | [Sr  Client Account Manager (Entertainment App) - Greater China Region](https://www.pinterestcareers.com/jobs/?gh_jid=8450299) | <div class="content-intro"><p><strong>About Pinterest:</strong></p> <p>Millions of people around the… | 2026-12-05 |
-| OpenAI | [Engineering Manager, AI for Law](https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5) |  | 2026-12-05 |
-| OpenAI | [Product Manager, ChatGPT Sites](https://jobs.ashbyhq.com/openai/d6870f09-938d-4fc8-bdbe-7f557b3c659c) |  | 2026-12-05 |
-| OpenAI | [Data Scientist, Experimentation Partnerships](https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b) |  | 2026-12-05 |
-| OpenAI | [Software Engineer, Safety Data Flywheel](https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa) |  | 2026-12-05 |
-| Notion | [Program Manager, Digital and Scaled Outcomes (Customer Success)](https://jobs.ashbyhq.com/notion/1c58623e-73f8-43c7-a342-1475c2eab7af) |  | 2026-12-05 |
-| Morgan Stanley | [Forward Deployed Engineer](https://morganstanley.eightfold.ai/careers?source=mscom&start=0&pid=549801368453&sort_by=timestamp) |  | 2026-12-05 |
-| Morgan Stanley | [Quants/Strats (Institutional Securities) : Job Level - Associate](https://morganstanley.eightfold.ai/careers?source=mscom&start=0&pid=549801705774&sort_by=timestamp) |  | 2026-12-05 |
-| Morgan Stanley | [Research (Institutional Securities) : Job Level - Vice President - Life Sciences Tools & Diagnostics](https://morganstanley.eightfold.ai/careers?source=mscom&start=0&pid=549801728381&sort_by=timestamp) |  | 2026-12-05 |
+| Xiaomi | [前端开发工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7542806188334710893/detail) | 1. 参与工厂制造和供应链系统的前端开发和运维工作
+2. 对现存或未来系统进行宏观的思考，规划形成统一的框架、平台或组件;
+3. 攻克复杂业务场景下的前端技术难题，包括大规模数据可视化、实时通信、高性… | 2026-12-07 |
+| Xiaomi | [高级Java开发工程师-汽车有数](https://xiaomi.jobs.f.mioffice.cn/index/position/7542402072160223340/detail) | - 参与汽车有数核心代码编写；
+- 负责系统性能优化、高并发支持、稳定性保障；
+1.本科及以上学历，精通Java，8年以上Java开发经验，能独立完成大型模块开发。
+2.熟悉Spring MVC，Sp… | 2026-12-07 |
+| Xiaomi | [测试工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7542805315080077421/detail) | 1.负责汽车数字化系统和软件的测试工作，保证软件系统高质量交付和运行
+2.根据项目计划和软件需求制定测试计划，设计测试用例和测试方案。
+3.负责产品的功能，性能，可靠性等方面的测试工作，执行测试用例，… | 2026-12-07 |
+| Xiaomi | [技术架构师(智能制造)](https://xiaomi.jobs.f.mioffice.cn/index/position/7542806235764473964/detail) | 1. 负责智能制造（IOT、工业智能、数字孪生、工业大数据）核心系统的技术架构设计，技术选型、技术风险评估，蓝图规划和解决方案落地；
+2. 深入发掘和分析业务需求，撰写技术方案和系统设计;
+3. 负责… | 2026-12-07 |
+| Xiaomi | [高级Java开发工程师-总基线](https://xiaomi.jobs.f.mioffice.cn/index/position/7535817766798229612/detail) | - 参与总基线平台架构设计与核心代码编写；
+- 负责系统性能优化、高并发支持、稳定性保障；
+1.本科及以上学历，精通Java，3年以上Java开发经验，能独立完成大型模块开发。
+2.熟悉Spring … | 2026-12-07 |
+| Xiaomi | [高级Java开发工程师-Miracle](https://xiaomi.jobs.f.mioffice.cn/index/position/7533466758537068652/detail) | - 参与Miracle平台架构设计与核心代码编写；
+- 负责系统性能优化、高并发支持、稳定性保障；
+1.本科及以上学历，精通Java，8年以上Java开发经验，能独立完成大型模块开发。
+2.熟悉Spr… | 2026-12-07 |
+| Xiaomi | [java后端工程师（产销协同）](https://xiaomi.jobs.f.mioffice.cn/index/position/7550959121584998699/detail) | 1. 参与供应链采购和产销(APS、MRP、排产排程)等制造域核心系统的架构设计与技术方案落地，负责核心模块的代码实现与性能优化
+2. 主导复杂业务需求的系统设计与技术实现，编写高质量技术文档，确保代… | 2026-12-07 |
+| Xiaomi | [零售顾问-东莞高埗](https://xiaomi.jobs.f.mioffice.cn/index/position/7616555622003476755/detail) | 1、产品讲解：用最热情的方式接待所有进店用户，提供专业的产品讲解，结合用户情况与使用场景，使用户理解产品的核心价值，激发用户对于品牌与产品的热情；
+2、试乘试驾：为顾客提供专业的试乘试驾服务，通过在实… | 2026-12-07 |
+| Xiaomi | [小米汽车-产品专家-临沂](https://xiaomi.jobs.f.mioffice.cn/index/position/7714661652214729002/detail) | 1、产品讲解，⽤最热情的⽅式接待所有进店⽤户，提供专业的产品讲解，结合⽤户情况与使⽤场景，使⽤户理解产 品的核⼼价值，激发⽤户对于品牌与产品的热情；
+2、试乘试驾：为顾客提供专业的试乘试驾服务，通过在… | 2026-12-07 |
+| Xiaomi | [运营商经理](https://xiaomi.jobs.f.mioffice.cn/index/position/7711258403456583946/detail) | 1、与省移动进行平台工作的日常对接；
+2、负责省内运营商串号二级 boss 录入和地市别客户别串号订单处理；
+3、对接总部商务及省份专卖店授权店，处理客户突发串号问题；
+4、协助运营商经理做运营商侧数… | 2026-12-07 |
+| Xiaomi | [业财产品经理](https://xiaomi.jobs.f.mioffice.cn/index/position/7716519783722207530/detail) | - 负责小米业财一体化产品方案设计，开展结算、计税、发票、核算等财税核心模块的需求调研、方案输出、落地推进与持续迭代；
+- 搭建业财一体化数字化端到端链路，提炼共性规则、沉淀标准化可复用能力，持续推进… | 2026-12-07 |
+| Xiaomi | [零售顾问](https://xiaomi.jobs.f.mioffice.cn/index/position/7713874285715507506/detail) | 职位描述1、产品讲解，⽤最热情的⽅式接待所有进店⽤户，提供专 业的产品讲解，结合⽤户情况与使⽤场景，使⽤户理解产 品的核⼼价值，激发⽤户对于品牌与产品的热情；
+2、试乘试驾：为顾客提供专业的试乘试驾服… | 2026-12-07 |
+| Xiaomi | [部门助理](https://xiaomi.jobs.f.mioffice.cn/index/position/7716521040851241243/detail) | 1、端到端负责企业文化活动,包括统筹策划活动、预算及资源协调。结合热点或文化
+主题设计活动形式,增强员工归属感与外部品牌形象;
+2、协助部门负责人制定文化品牌建设,活动开展,归档文化活动资料,建立文化… | 2026-12-07 |
+| Xiaomi | [零售顾问](https://xiaomi.jobs.f.mioffice.cn/index/position/7713873772164811049/detail) | 职位描述
+1、产品讲解，⽤最热情的⽅式接待所有进店⽤户，提供专 业的产品讲解，结合⽤户情况与使⽤场景，使⽤户理解产 品的核⼼价值，激发⽤户对于品牌与产品的热情；
+2、试乘试驾：为顾客提供专业的试乘试驾… | 2026-12-07 |
+| Xiaomi | [芯片硬件测试工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7543683725595869293/detail) | 1. 依据相关行业标准及国家规范，制定产品硬件测试需求，编写硬件测试方案及相关标准；
+2.负责产品的硬件功能性测试、电气性能、可靠性、SI/PI、电源、功耗等测试；
+3.负责测试报告的撰写，对测试结果… | 2026-12-07 |
+| Xiaomi | [高级产品经理](https://xiaomi.jobs.f.mioffice.cn/index/position/7716371537431054618/detail) | 2B销售系统的规划与实施，负责对接国际销售部门需求，涉及B2B渠道销售，市场&零售返利、费用管理等业务流程，从协同效率角度对全业务流程和系系统功能进行梳理并实现。
+1、负责CRM系统相关产品的规划与设… | 2026-12-07 |
+| Xiaomi | [零售顾问](https://xiaomi.jobs.f.mioffice.cn/index/position/7713876055795747113/detail) | 1、产品讲解，⽤最热情的⽅式接待所有进店⽤户，提供专 业的产品讲解，结合⽤户情况与使⽤场景，使⽤户理解产 品的核⼼价值，激发⽤户对于品牌与产品的热情；
+2、试乘试驾：为顾客提供专业的试乘试驾服务，通过… | 2026-12-07 |
+| Xiaomi | [手机GTM/Smartphone GTM](https://xiaomi.jobs.f.mioffice.cn/index/position/7716449088279447862/detail) | 1. 市场和消费者洞察：分析市场及竞争情况，总结研究，并输出市场策略。对市场、行业、竞争对手，消费者开展调研和洞察，收集宏观市场、行业（含客户/渠道）、消费者和竞争数据，输出有价值的洞察分析报告。
+2… | 2026-12-07 |
+| Xiaomi | [小米汽车-区域市场-辽宁](https://xiaomi.jobs.f.mioffice.cn/index/position/7716463911180339492/detail) | 1、支持区域销售团队达成业务目标，承接总部落地区域内的各类活动，并负责策划并执行区域内的市场活动，整合资源及落地；包括但不限于年度车展、新店开业、大型异业合作、门店联动活动策划执行及推广等；
+2、挖掘… | 2026-12-07 |
+| Xiaomi | [ESIM 开发测试工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7716480162472282411/detail) | 1. 负责 开发阶段的eSIM 端到端测试设计与执行，覆盖 eUICC、SM-DP+/SM-DS/eIM 平台、车端 IPA/LPA、蜂窝网络APN通道全链路。
+2. 验证 Profile 下载、安装… | 2026-12-07 |
+| Xiaomi | [市场主管](https://xiaomi.jobs.f.mioffice.cn/index/position/7716366835318622473/detail) | 1.活动全流程统筹
+负责区域汽车线下活动的策划、执行与效果复盘全流程管理，涵盖本地车展、商圈巡展、外拓活动、门店开业、。试驾活动等，确保每场活动高质量落地
+2.活动策略与节奏统筹
+结合公司新车发布节奏… | 2026-12-07 |
+| Tencent | [《无畏契约手游》- 电竞赛事品牌发行经理](http://careers.tencent.com/jobdesc.html?postId=2122871498669735936) | 1.负责无畏契约手游电竞赛事的品牌战略与长期经营，明确阶段目标、用户认知路径和核心价值表达，并推动品牌主张持续落地；
+2.将年度赛事进程转化为可持续追更的传播主线，围绕重要赛季节点规划内容主题、发行节… | 2026-12-07 |
+| Tencent | [S2-PCG财务管理（内容方向）](http://careers.tencent.com/jobdesc.html?postId=2108134538449432576) | 1.负责视频国内外内容制作及发行财务管理工作，参与内容全周期财务流程支持，包括立项评估、合作签约、投入产出测算等，提供财务意见；
+2.项目成本核算及分析，判断AI技术应用对内容项目成本结构的影响，梳理… | 2026-12-07 |
+| Tencent | [和平精英--游戏研发项目经理-新星引力计划](http://careers.tencent.com/jobdesc.html?postId=2094637524067725312) | 1.研发专项管理：负责游戏研发技术专项的全周期管理，包含：目标拆解、里程碑制定、执行跟踪，推动专项从立项到闭环落地；
+2.外网问题处理专项：负责游戏线上音频异常、安全、崩溃等问题的分级响应与闭环，深挖… | 2026-12-07 |
+| Tencent | [《暗区突围》手游-海外创作者运营](http://careers.tencent.com/jobdesc.html?postId=2085237154879029248) | 1.负责海外社媒达人招募挖掘、签约、管理和运营工作；
+2.熟悉KOL/KOC生态搭建与培养，审核达人创意脚本，分游戏类型制定内容营销方案；
+3.对创作者进行日常管理与维护，负责维持创作者与产品间的反馈… | 2026-12-07 |
+| Tencent | [企业微信-AI产品经理-搜索方向](http://careers.tencent.com/jobdesc.html?postId=2112375607512969216) | 1.负责企业微信内的搜索产品功能与策略设计，覆盖全局搜索、PC 端主搜、聊天内搜索等场景，结合 AI 与大模型能力（如语义理解、意图判断、结果质量等）持续优化用户找人、找群、找内容的搜索体验；
+2.深… | 2026-12-07 |
+| Tencent | [《无畏契约》-品牌经理](http://careers.tencent.com/jobdesc.html?postId=2122242864347000832) | 1.以产品数据增长、市场热度提升、玩家口碑保障为目标，负责无畏契约游戏以及无畏巡回品牌定位、市场策略制定等工作；
+2.洞察产品与用户需求，负责无畏契约游戏以及无畏巡回营销创意、线下活动、广告投放、公关… | 2026-12-07 |
+| Tencent | [育碧合作业务-商务拓展经理](http://careers.tencent.com/jobdesc.html?postId=2085552140285296640) | 1.负责部门与育碧的重点项目商务合作，协调内外部沟通,解决合作推进中的重要卡点，提升合作效率，优化合作关系；
+2.负责重点产品的BD合作，IP联动，资源整合等商务合作内容；
+3.推进育碧合作新业务的商… | 2026-12-07 |
+| Tencent | [《王者荣耀》宣发视觉设计师-新星引力计划](http://careers.tencent.com/jobdesc.html?postId=2128668654940893184) | 1.负责游戏品牌、重点版本、运营节点及赛事等项目的视觉开发，通过品牌化的视觉策略与设计表达，准确传递项目核心内容；
+2.深入理解游戏基调及项目需求，梳理版本主题、传播重点与目标受众，明确视觉概念及设计… | 2026-12-07 |
+| Tencent | [海外游戏用户增长（UA）专家](http://careers.tencent.com/jobdesc.html?postId=2096929400519045120) | 1.负责腾讯游戏海外项目移动端为主的 UA 策略，根据产品阶段、目标市场和用户特征制定渠道组合、预算配置及阶段目标；
+2.负责 GP、Meta、TikTok 等主流渠道的账户搭建、投放执行、日常优化与… | 2026-12-07 |
+| Tencent | [《暗区突围》端游-资深战斗策划](http://careers.tencent.com/jobdesc.html?postId=2125113894283427840) | 1.基于写实风格，负责游戏内战斗模块相关的设计和制作，包括玩法操作设计与优化、角色健康状态、装备道具等；
+2.设计、推进制作、验收、迭代战斗模块的功能、手感、美术表现等；
+3.撰写相关需求，协调和优化… | 2026-12-07 |
+| Tencent | [程序负责人](http://careers.tencent.com/jobdesc.html?postId=2118179176891723776) | 1.技术架构与决策：负责 Supercell 系列游戏合作项目的整体技术架构设计与关键决策，确保技术方案支撑长线运营与全球化品质标准；
+2.团队技术管理：统筹程序团队（客户端、服务端、引擎、工具链等方… | 2026-12-07 |
+| Tencent | [J3-UE5动作游戏-UE5客户端开发工程师-系统](http://careers.tencent.com/jobdesc.html?postId=2113462102973923328) | 1.负责游戏系统，平台组件等相关功能研发；
+2.负责解决系统模块以及多平台的各类疑难问题；
+3.负责系统的底层技术维护与优化；
+4.构建并持续优化 AI Coding 工作流，使用 AI 编码 Age… | 2026-12-07 |
+| Tencent | [《三角洲行动》3D武器设计师](http://careers.tencent.com/jobdesc.html?postId=2127982746327494656) | 1.负责游戏内武器和硬表面相关3D资产的制作；
+2.负责游戏内商业化相关3D资产的制作；
+3.负责对接外包制作内容的反馈，跟进版本内资产品质，跟进版本内落地效果。 | 2026-12-07 |
+| Tencent | [腾讯营销-行业策略产品经理-非闭环电商方向](http://careers.tencent.com/jobdesc.html?postId=2108144064942751744) | 1.负责动态商品广告、程序化创意、AI商品广告体系相关的产品规划，通过客户研究与数据分析，持续提升非闭环电商相关广告产品的投放效果表现；
+2.深入理解广告投放机制与人货匹配逻辑，优化商品与人群、出价策… | 2026-12-07 |
+| Tencent | [J3-UE5动作游戏-UE5客户端开发工程师-玩法](http://careers.tencent.com/jobdesc.html?postId=2113462100310540288) | 1.负责UE5动作类游戏模式框架的架构设计与落地；
+2.负责UE5动作类游戏的具体Gameplay玩法的设计与实现；
+3.构建并持续优化 AI Coding 工作流，使用 AI 编码 Agent 提升… | 2026-12-07 |
+| Tencent | [J3-UE5微恐射击-UE5客户端开发](http://careers.tencent.com/jobdesc.html?postId=2096953915974266880) | 1.负责游戏中gameplay各模块的设计与开发，根据需求制定合理技术方案并实现；
+2.负责游戏中相关模块的工具扩展与工具链建设，参与规范制定、性能优化等工作；
+3.参与引擎特性开发和技术预研，根据需… | 2026-12-07 |
+| Tencent | [Miora-资深 AI 工具链研发工程师-游戏技术方向](http://careers.tencent.com/jobdesc.html?postId=2101490748754145280) | 1.负责 AI 工具与资产处理链路的设计、工程实现和持续优化；
+2.建设面向实际业务任务的能力评测体系，完成指标设计、测试集建设、技术选型与效果验证；
+3.负责不同技术能力的接入、前后处理、参数配置、… | 2026-12-07 |
+| Tencent | [企业微信-商务拓展经理-工业行业（广州/深圳/上海）](http://careers.tencent.com/jobdesc.html?postId=2098283759018356736) | 1.负责企业微信在华北区域头部工业客户、区域国企新客户的拓展，完成新客户拓新及商业化产品的销售达成；
+2.对存量客户进行维系，深化客户使用，提升各类SKU及企业微信AI能力在存量客户的渗透，持续总结提… | 2026-12-07 |
+| Tencent | [欢乐工作室-预研项目游戏关卡策划](http://careers.tencent.com/jobdesc.html?postId=2097224980621344768) | 1.负责休闲竞技品类的PVEVP玩法关卡中创意设计、原型制作与全流程落地；
+2.独立产出关卡玩法方案、机制组合、特殊事件以及基于区域的特殊关卡体验；
+3.运用UE蓝图快速搭建玩法原型并敏捷迭代，验证新… | 2026-12-07 |
+| Tencent | [《英雄联盟》-云顶之弈-游戏运营-内容运营](http://careers.tencent.com/jobdesc.html?postId=2117468201821585408) | 1.负责英雄联盟云顶之弈，以及金铲铲之战PC版游戏内容运营工作；
+2.负责根据云顶之弈版本、赛季内容，制定PGC、PUGC内容策略并推动落地；
+3.负责对接链路上下游各合作伙伴、KOL，协调资源推动内… | 2026-12-07 |
+| Tencent | [Miora-全栈研发工程师-创意工具方向](http://careers.tencent.com/jobdesc.html?postId=2101490751358808064) | 1.负责Miora Agent研发工作，涵盖需求分析、架构设计、前后端开发及模型集成；
+2.负责AI原生交互方案设计与研发，持续优化AI编辑和生成业务效果；
+3.主导技术方案规划与评审，精心输出高质量… | 2026-12-07 |
+| Tencent | [《英雄联盟》IP-在研产品项目负责人](http://careers.tencent.com/jobdesc.html?postId=2126315955503153152) | 1.统筹在研项目全生命周期，协调研发 / 美术/ 策划 /运营等团队，保障里程碑交付；
+2.对接开发商团队，把控内容合规与资源协同；
+3.对 DAU、留存、付费等核心指标负责，联合运营制定版本与商业化… | 2026-12-07 |
+| Tencent | [推荐算法工程师](http://careers.tencent.com/jobdesc.html?postId=2116136739608375296) | 1.负责游戏平台推荐系统的方案设计，推动从内容理解、特征构建到召回、排序的落地与优化；
+2.结合游戏源码、录屏、图片及介绍，建设游戏分类、玩法识别、质量评价等多维标签体系，探索 LLM / VLM 与… | 2026-12-07 |
+| Tencent | [《英雄联盟》-高级游戏策划](http://careers.tencent.com/jobdesc.html?postId=2108167475286949888) | 1.熟练运用AI工具，搭建玩法专属数值体系，系统框架，监控数据、持续调优，保障玩法生态平衡；
+2.跨部门协同与项目管理：对接策划、研发、美术、及海外团队，同步项目进度，协调资源解决问题。负责运营侧需求… | 2026-12-07 |
+| Tencent | [无畏契约手游-品牌经理](http://careers.tencent.com/jobdesc.html?postId=2127230071340187648) | 1.负责无畏契约手游的整体品牌策略制定与执行，包括市场定位、目标用户分析和品牌调性塑造；
+2.制定并落地无畏契约手游游戏版本营销计划，通过线上线下渠道组合推广，提升产品数据、市场热度、玩家口碑；
+3.… | 2026-12-07 |
+| Tencent | [腾讯游戏-语音大模型数据策略产品经理-端到端同传](http://careers.tencent.com/jobdesc.html?postId=2096804373228339200) | 1.建设多语种语音大模型（端到端同传、ASR、TTS等）训练数据体系，覆盖中文、英语、阿拉伯语、俄语、土耳其语、泰语、印尼语、越南语等20余个语种。与算法/产品团队协同，评估数据缺口，针对语种特点和模… | 2026-12-07 |
+| Tencent | [《英雄联盟》-商业化运营](http://careers.tencent.com/jobdesc.html?postId=2108167594161909760) | 1.完善英雄联盟商业化体系。发掘市场需求，设计与规划商业化运营策略，实现商业化目标；
+2.熟练使用AI工具，制定价格策略、建设商品价值体系，建设消费数据仓库，建设与维护消费用户画像；
+3.深入研究本地… | 2026-12-07 |
+| Tencent | [UE5自研IP跨平台射击游戏-数值策划](http://careers.tencent.com/jobdesc.html?postId=2096796011564548096) | 1.负责游戏经济系统、战斗数值、成长数值等核心数值模块的设计、建模与维护，保障数值体系的长期健康；
+2.搭建数值模型与投放框架，输出经济投放、掉落曲线、装备成长等数值方案，跟进版本上线后的调优；
+3.… | 2026-12-07 |
+| Tencent | [魔方技术中心-高级技术美术-Pipeline TA方向](http://careers.tencent.com/jobdesc.html?postId=2084563314133872640) | 1.负责游戏美术 Pipeline 相关工具、流程系统及配套服务的设计、开发和维护，覆盖资产生产、流转、校验、发布等核心环节，通过工具和流程优化提升项目美术生产效率与品质；
+2.对接项目需求，结合项目… | 2026-12-07 |
